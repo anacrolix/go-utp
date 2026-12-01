@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.1.0 — 2026-12-02
 
 - Split out of [go-libutp](https://github.com/anacrolix/go-libutp), where these packages were added
   but never released. The `utp` package is now this module's root, so the import path is
