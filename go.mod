@@ -3,7 +3,7 @@ module github.com/anacrolix/go-utp
 go 1.24.0
 
 require (
-	github.com/anacrolix/go-libutp v1.5.2-0.20260908013213-836dd42cdde6
+	github.com/anacrolix/go-libutp v1.6.0
 	github.com/anacrolix/missinggo v1.2.1
 	github.com/go-quicktest/qt v1.102.0
 	golang.org/x/net v0.47.0
