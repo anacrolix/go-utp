@@ -6,7 +6,7 @@
   but never released. The `utp` package is now this module's root, so the import path is
   `github.com/anacrolix/go-utp` rather than `github.com/anacrolix/go-libutp/utp`, and the pure Go
   implementation is `github.com/anacrolix/go-utp/purego`. go-libutp keeps the cgo wrapper around
-  the vendored C++ sources, and this module depends on it for `utp.LibUtp`
+  the vendored C++ sources, and this module depends on it (v1.6.0 or later) for `utp.LibUtp`
 - `utp` is one interface over both implementations, selected at build time. `utp.Default` is
   libutp; the `purego` build tag or `CGO_ENABLED=0` makes it `utp.PureGo` and leaves the C++
   sources uncompiled. `utp.Socket` and `utp.Implementation` are both interfaces, so code can be
